@@ -31,7 +31,7 @@ a {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 92px 50px 96px 30px;
+  padding: 92px 50px 88px 30px;
 }
 
 .header__menu {
@@ -84,7 +84,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 757px;
+  min-height: 747px;
   padding: 165px 50px 50px;
   background-image: url("../images/cover.jpg");
   background-position: center;
@@ -237,7 +237,7 @@ a {
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  margin: 120px 25px 0;
+  margin: 154px 25px 0;
 }
 
 .about__column_logo {
@@ -262,7 +262,7 @@ a {
 }
 
 .about__column_text {
-  padding-top: 70px;
+  padding-top: 100px;
 }
 
 .about__title {
