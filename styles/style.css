@@ -1,1 +1,554 @@
-/* место для вашего кода */
+
+/* Общие стили */
+
+body {
+  width: 100%;
+  max-width: 1100px;
+  background-color: #fff;
+  color: #000;
+}
+
+a {
+  text-decoration: none;
+}
+
+.address {
+  max-width: 240px;
+  font-size: 18px;
+  font-style: normal;
+  line-height: 24px;
+}
+
+.address a {
+  display: block;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Шапка */
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+  padding: 92px 50px 96px 30px;
+}
+
+.header__menu {
+  justify-self: start;
+}
+
+.header__links-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding-left: 20px;
+  font-size: 18px;
+}
+
+.header__links-list-item {
+  padding-left: 2px;
+}
+
+.header__links-list-item:first-child {
+  list-style: none;
+}
+
+.header__links-list-item_active .header__link {
+  text-decoration: none;
+}
+
+.header__link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.header__logo {
+  display: block;
+  width: 148px;
+}
+
+.header__logo-image {
+  display: block;
+  width: 100%;
+}
+
+.header__address {
+  justify-self: end;
+}
+
+/* Обложка */
+
+.cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 757px;
+  padding: 165px 50px 50px;
+  background-image: url("../images/cover.jpg");
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: rgb(0 0 0 / 60%);
+}
+
+.cover__title {
+  position: relative;
+  z-index: 2;
+  font-size: 100px;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: 30px;
+  text-transform: uppercase;
+}
+
+.aligned-text {
+  display: block;
+  margin-left: -10px;
+}
+
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: right;
+}
+
+.cover__description {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cover__description-text {
+  font-size: 22px;
+  line-height: 28px;
+  word-spacing: 18px;
+  text-transform: uppercase;
+}
+
+.bet-button {
+  flex-shrink: 0;
+  padding: 12px 32px;
+  border: 1px solid #fff;
+  color: #fff;
+  font-size: 22px;
+  line-height: 26px;
+  text-transform: uppercase;
+}
+
+/* Лоты */
+
+.lots {
+  padding: 180px 25px 0;
+}
+
+.lots__heading {
+  margin-bottom: 27px;
+  padding-left: 40px;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 47px;
+}
+
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+}
+
+.lots__card-list-item {
+  flex: 1 1 30%;
+  min-width: 0;
+  min-height: 596px;
+}
+
+.card-link {
+  display: block;
+  height: 100%;
+  color: #fff;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 596px;
+  padding: 50px 40px;
+  background-position: center;
+  background-size: cover;
+}
+
+.card_type_film {
+  background-image: url("../images/card-lot-01.jpg");
+}
+
+.card_type_book {
+  background-image: url("../images/card-lot-02.jpg");
+}
+
+.card_type_picture {
+  background-image: url("../images/card-lot-03.jpg");
+}
+
+.card__title {
+  position: relative;
+  z-index: 2;
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 26px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-transform: uppercase;
+}
+
+.card__text {
+  position: relative;
+  z-index: 2;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.lots__look-more-link {
+  display: inline-block;
+  margin: 30px 0 0 40px;
+  font-size: 20px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Об аукционе */
+
+.about {
+  display: grid;
+  grid-template-columns: 334px 1fr;
+  gap: 25px;
+  margin: 120px 25px 0;
+}
+
+.about__column_logo {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.about__logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background-color: #000;
+}
+
+.about__logo-image {
+  display: block;
+  width: 148px;
+}
+
+.about__column_text {
+  padding-top: 70px;
+}
+
+.about__title {
+  margin-bottom: 100px;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 47px;
+}
+
+.about__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+/* Подвал */
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: start;
+  margin-top: 180px;
+  padding: 0 25px 88px;
+}
+
+.footer__address {
+  justify-self: start;
+}
+
+.footer__menu {
+  justify-self: center;
+  text-align: center;
+}
+
+.footer__menu-list {
+  list-style: none;
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.footer__menu-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer__social-list {
+  display: flex;
+  justify-self: end;
+  gap: 48px;
+  list-style: none;
+}
+
+.footer__social-list-item {
+  width: 48px;
+  height: 48px;
+}
+
+.footer__social-list-item a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.footer__social-list-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Адаптация */
+
+@media (max-width: 900px) {
+  .header {
+    grid-template-columns: 1fr min-content;
+    gap: 30px;
+    padding: 40px 30px;
+  }
+
+  .header__logo {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .header__menu {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .header__address {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .cover {
+    min-height: 600px;
+    padding: 100px 30px 40px;
+  }
+
+  .cover__title {
+    font-size: clamp(48px, 10vw, 80px);
+    letter-spacing: 0.2em;
+  }
+
+  .cover__description-text {
+    font-size: 16px;
+    word-spacing: 5px;
+  }
+
+  .bet-button {
+    padding: 10px 16px;
+    font-size: 16px;
+  }
+
+  .lots {
+    padding: 100px 30px 0;
+  }
+
+  .lots__card-list-item {
+    flex-basis: 45%;
+  }
+
+  .about {
+    grid-template-columns: 1fr 2fr;
+    margin: 100px 30px 0;
+  }
+
+  .about__logo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .about__logo-image {
+    width: 120px;
+  }
+
+  .about__column_text {
+    padding-top: 30px;
+  }
+
+  .about__title {
+    margin-bottom: 50px;
+  }
+
+  .footer {
+    margin-top: 100px;
+    padding: 0 30px 50px;
+    gap: 25px;
+  }
+
+  .footer__social-list {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 20px;
+  }
+
+  .header__menu {
+    order: 2;
+  }
+
+  .header__logo {
+    order: 1;
+  }
+
+  .header__address {
+    order: 3;
+    align-self: flex-start;
+  }
+
+  .header__links-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding-left: 0;
+    font-size: 15px;
+  }
+
+  .cover {
+    min-height: 500px;
+    padding: 90px 20px 30px;
+  }
+
+  .cover__title {
+    font-size: clamp(38px, 11vw, 60px);
+    letter-spacing: 0.15em;
+  }
+
+  .cover__description {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cover__description-text {
+    font-size: 14px;
+  }
+
+  .bet-button {
+    align-self: flex-end;
+  }
+
+  .lots {
+    padding: 70px 20px 0;
+  }
+
+  .lots__heading {
+    padding-left: 0;
+    font-size: 32px;
+  }
+
+  .lots__card-list {
+    flex-direction: column;
+  }
+
+  .lots__card-list-item,
+  .card {
+    min-height: 450px;
+  }
+
+  .card {
+    padding: 35px 25px;
+  }
+
+  .card__title {
+    font-size: 20px;
+  }
+
+  .card__text {
+    font-size: 17px;
+    line-height: 22px;
+  }
+
+  .lots__look-more-link {
+    margin-left: 0;
+  }
+
+  .about {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 80px 20px 0;
+  }
+
+  .about__logo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .about__column_text {
+    padding-top: 0;
+  }
+
+  .about__title {
+    margin-bottom: 35px;
+    font-size: 32px;
+  }
+
+  .about__text {
+    font-size: 17px;
+    line-height: 22px;
+  }
+
+  .footer {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    margin-top: 80px;
+    padding: 0 20px 40px;
+  }
+
+  .footer__menu {
+    align-self: flex-start;
+    text-align: left;
+  }
+
+  .footer__social-list {
+    align-self: flex-start;
+    gap: 25px;
+  }
+}
